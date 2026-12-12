@@ -10,6 +10,12 @@ longitude,Longitude,,,,
 source,Source,,,,
 identifier,Source Identifier,,,,
 type,Type,,,DCTERMS.type,
-format,Format,,,,encodingFormat
+format,Medium,,,,encodingFormat
 language,Language,,,DCTERMS.language,
 rightsstatement,,,,DCTERMS.rights,license
+rights,Rights,,,DCTERMS.rights,
+alternative_title,Alternative Title,,,DCTERMS.alternative,
+city,City,,,,
+country,Country,,,,
+published,Published,,,,
+date_uploaded,Date Uploaded,,,,
